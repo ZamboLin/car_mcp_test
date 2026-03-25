@@ -1,0 +1,974 @@
+接口地址：https://api.tanshuapi.com/api/car/v1/carBrand
+返回格式：json
+请求方式：不限
+请求示例：https://api.tanshuapi.com/api/car/v1/carBrand?key=
+接口备注：
+请求参数说明:
+名称	必填	类型	说明
+key	是	string	个人中心查看
+返回参数说明:
+名称	类型	说明
+main_brand_id	int	一级品牌ID
+main_brand_name	string	一级品牌名称
+letter	string	首字母
+img	string	图片
+brand_list	string	二级品牌列表
+brand_list.brand_id	int	二级品牌ID
+brand_list.brand_name	string	二级品牌名称
+
+
+
+{
+    "code":1,
+    "msg":"操作成功",
+    "data":[
+        {
+            "main_brand_id":1,
+            "main_brand_name":"奥迪",
+            "letter":"A",
+            "img":"",
+            "brand_list":[
+                {
+                    "brand_id":437,
+                    "brand_name":"上汽奥迪"
+                },
+                {
+                    "brand_id":441,
+                    "brand_name":"一汽-大众奥迪"
+                },
+                {
+                    "brand_id":457,
+                    "brand_name":"奥迪(进口)"
+                },
+                {
+                    "brand_id":523,
+                    "brand_name":"Audi Sport"
+                }
+            ]
+        },
+        {
+            "main_brand_id":2,
+            "main_brand_name":"阿斯顿·马丁",
+            "letter":"A",
+            "img":"",
+            "brand_list":[
+                {
+                    "brand_id":535,
+                    "brand_name":"阿斯顿·马丁"
+                }
+            ]
+        },
+        {
+            "main_brand_id":3,
+            "main_brand_name":"阿尔法·罗密欧",
+            "letter":"A",
+            "img":"",
+            "brand_list":[
+                {
+                    "brand_id":562,
+                    "brand_name":"阿尔法·罗密欧"
+                }
+            ]
+        },
+        {
+            "main_brand_id":4,
+            "main_brand_name":"ARCFOX极狐",
+            "letter":"A",
+            "img":"",
+            "brand_list":[
+                {
+                    "brand_id":581,
+                    "brand_name":"北汽新能源"
+                }
+            ]
+        },
+        {
+            "main_brand_id":5,
+            "main_brand_name":"爱驰",
+            "letter":"A",
+            "img":"",
+            "brand_list":[
+                {
+                    "brand_id":588,
+                    "brand_name":"爱驰汽车"
+                }
+            ]
+        },
+        {
+            "main_brand_id":6,
+            "main_brand_name":"ABT",
+            "letter":"A",
+            "img":"",
+            "brand_list":[
+                {
+                    "brand_id":593,
+                    "brand_name":"ABT"
+                }
+            ]
+        },
+        {
+            "main_brand_id":7,
+            "main_brand_name":"艾康尼克",
+            "letter":"A",
+            "img":"",
+            "brand_list":[
+                {
+                    "brand_id":618,
+                    "brand_name":"艾康尼克ICONIQ Motors"
+                }
+            ]
+        },
+        {
+            "main_brand_id":8,
+            "main_brand_name":"安凯客车",
+            "letter":"A",
+            "img":"",
+            "brand_list":[
+                {
+                    "brand_id":621,
+                    "brand_name":"安凯客车"
+                }
+            ]
+        },
+        {
+            "main_brand_id":9,
+            "main_brand_name":"Ariel",
+            "letter":"A",
+            "img":"",
+            "brand_list":[
+                {
+                    "brand_id":623,
+                    "brand_name":"Ariel"
+                }
+            ]
+        },
+        {
+            "main_brand_id":10,
+            "main_brand_name":"Aviar",
+            "letter":"A",
+            "img":"",
+            "brand_list":[
+                {
+                    "brand_id":626,
+                    "brand_name":"Aviar"
+                }
+            ]
+        },
+        {
+            "main_brand_id":11,
+            "main_brand_name":"APEX",
+            "letter":"A",
+            "img":"",
+            "brand_list":[
+                {
+                    "brand_id":628,
+                    "brand_name":"APEX"
+                }
+            ]
+        },
+        {
+            "main_brand_id":12,
+            "main_brand_name":"Aspark",
+            "letter":"A",
+            "img":"",
+            "brand_list":[
+                {
+                    "brand_id":630,
+                    "brand_name":"Aspark"
+                }
+            ]
+        },
+        {
+            "main_brand_id":13,
+            "main_brand_name":"AUXUN傲旋",
+            "letter":"A",
+            "img":"",
+            "brand_list":[
+                {
+                    "brand_id":632,
+                    "brand_name":"车驰汽车"
+                }
+            ]
+        }
+    ]
+}
+
+
+
+
+接口地址：https://api.tanshuapi.com/api/car/v1/carSeries
+返回格式：json
+请求方式：不限
+请求示例：https://api.tanshuapi.com/api/car/v1/carSeries?brand_id=441&key=
+接口备注：
+
+
+请求参数说明:
+名称	必填	类型	说明
+key	是	string	个人中心查看
+brand_id	是	int	二级品牌ID，从车辆品牌接口brand_list下brand_id获取
+返回参数说明:
+名称	类型	说明
+series_id	int	车系ID
+series_name	string	车系名称
+img	string	图片
+seriesplace	string	进口/国产
+sale_state	string	销售状态
+scale	string	车类型
+
+
+
+                
+{
+    "code":1,
+    "msg":"操作成功",
+    "data":[
+        {
+            "series_id":442,
+            "series_name":"奥迪A4L",
+            "img":"https://car2.autoimg.cn/cardfs/product/g30/M02/C7/14/autohomecar__ChsEoF6e6bmACh2AAA80aG5qjkg395.jpg",
+            "seriesplace":"合资",
+            "sale_state":"在售",
+            "scale":"中型车"
+        },
+        {
+            "series_id":443,
+            "series_name":"奥迪A6L",
+            "img":"https://car3.autoimg.cn/cardfs/product/g30/M04/80/81/autohomecar__ChwFlF-BZ0CAa0ZNABqAQHI1ZPg688.jpg",
+            "seriesplace":"合资",
+            "sale_state":"在售",
+            "scale":"中大型车"
+        },
+        {
+            "series_id":444,
+            "series_name":"奥迪A6L新能源",
+            "img":"https://car3.autoimg.cn/cardfs/product/g2/M0B/E3/F7/autohomecar__ChsEml2nD0KATt97AAz0CJEr9NE929.jpg",
+            "seriesplace":"合资",
+            "sale_state":"在售",
+            "scale":"中大型车"
+        },
+        {
+            "series_id":445,
+            "series_name":"奥迪Q5L",
+            "img":"https://car3.autoimg.cn/cardfs/product/g24/M00/61/A0/autohomecar__Chtk3WCiJ2-Af_RWACY1CyVq99U148.jpg",
+            "seriesplace":"合资",
+            "sale_state":"在售",
+            "scale":"中型SUV"
+        },
+        {
+            "series_id":446,
+            "series_name":"奥迪A3",
+            "img":"https://car2.autoimg.cn/cardfs/product/g30/M02/25/C0/autohomecar__ChsEoF-pNuOAZzDzACTok2HOnoI585.jpg",
+            "seriesplace":"合资",
+            "sale_state":"在售",
+            "scale":"紧凑型车"
+        },
+        {
+            "series_id":447,
+            "series_name":"奥迪Q3",
+            "img":"https://car3.autoimg.cn/cardfs/product/g26/M03/A3/EB/autohomecar__ChwFkF-BVymASEB4ABq-nlBdUuk962.jpg",
+            "seriesplace":"合资",
+            "sale_state":"在售",
+            "scale":"紧凑型SUV"
+        },
+        {
+            "series_id":448,
+            "series_name":"奥迪Q2L",
+            "img":"https://car2.autoimg.cn/cardfs/product/g26/M05/5A/37/autohomecar__ChwFkGEQ1tOAVWxhACLHKHAy4T4156.jpg",
+            "seriesplace":"合资",
+            "sale_state":"在售",
+            "scale":"小型SUV"
+        },
+        {
+            "series_id":449,
+            "series_name":"奥迪Q2L e-tron",
+            "img":"https://car2.autoimg.cn/cardfs/product/g26/M08/5E/E9/autohomecar__ChsEnFz-PK6AKWR5AAb_0TkX5cE445.jpg",
+            "seriesplace":"合资",
+            "sale_state":"在售",
+            "scale":"小型SUV"
+        },
+        {
+            "series_id":450,
+            "series_name":"奥迪Q5L Sportback",
+            "img":"https://car3.autoimg.cn/cardfs/product/g12/M07/72/16/autohomecar__ChwEnl_lz2uAR6ppAC4BVLCJdsY655.jpg",
+            "seriesplace":"合资",
+            "sale_state":"在售",
+            "scale":"中型SUV"
+        },
+        {
+            "series_id":451,
+            "series_name":"奥迪e-tron",
+            "img":"https://car3.autoimg.cn/cardfs/product/g27/M01/06/AA/autohomecar__ChsEfGAaPhGAMGPuACFU6_UtR4Y980.jpg",
+            "seriesplace":"合资",
+            "sale_state":"在售",
+            "scale":"中大型SUV"
+        },
+        {
+            "series_id":452,
+            "series_name":"奥迪Q3 Sportback",
+            "img":"https://car3.autoimg.cn/cardfs/product/g30/M05/F3/A4/autohomecar__ChsEoF6xOYGAKLy5AAiNVHhV5xI094.jpg",
+            "seriesplace":"合资",
+            "sale_state":"在售",
+            "scale":"紧凑型SUV"
+        },
+        {
+            "series_id":453,
+            "series_name":"奥迪Q5",
+            "img":"https://car2.autoimg.cn/cardfs/product/g22/M15/B2/29/autohomecar__wKjBwVmWr4yAKKv8AA8JLzGpyc0287.jpg",
+            "seriesplace":"合资",
+            "sale_state":"停售",
+            "scale":"中型SUV"
+        },
+        {
+            "series_id":454,
+            "series_name":"奥迪A4",
+            "img":"https://car0.autoimg.cn/upload/spec/3623/3623939103481.jpg",
+            "seriesplace":"合资",
+            "sale_state":"停售",
+            "scale":"中型车"
+        },
+        {
+            "series_id":455,
+            "series_name":"奥迪A6",
+            "img":"https://car1.autoimg.cn/upload/spec/642/642676701043.jpg",
+            "seriesplace":"合资",
+            "sale_state":"停售",
+            "scale":"中大型车"
+        },
+        {
+            "series_id":456,
+            "series_name":"奥迪Q4",
+            "img":"https://car1.autoimg.cn/upload/2013/12/7/20131207094229845264.jpg",
+            "seriesplace":"合资",
+            "sale_state":"停售",
+            "scale":"紧凑型SUV"
+        }
+    ]
+}
+
+
+
+
+接口地址：https://api.tanshuapi.com/api/car/v1/carList
+返回格式：json
+请求方式：不限
+请求示例：https://api.tanshuapi.com/api/car/v1/carList?series_id=442&key=
+接口备注：
+请求参数说明:
+名称	必填	类型	说明
+key	是	string	个人中心查看
+series_id	是	int	车系ID，从车辆车系接口series_id获取
+返回参数说明:
+名称	类型	说明
+cid	int	车型ID
+name	string	车型名称
+img	string	图片（有效期24小时，建议自行下载保存，避免丢失）
+sale_state	string	销售状态
+scale	string	车类型
+year	string	年款
+price	string	厂家指导价
+
+
+
+                
+{
+    "code":1,
+    "msg":"操作成功",
+    "data":[
+        {
+            "cid":5848,
+            "name":"2020款 35 TFSI 时尚动感型",
+            "img":"",
+            "sale_state":"在售",
+            "scale":"中型车",
+            "year":"2020",
+            "price":"30.58万"
+        },
+        {
+            "cid":5849,
+            "name":"2020款 40 TFSI 时尚动感型",
+            "img":"",
+            "sale_state":"在售",
+            "scale":"中型车",
+            "year":"2020",
+            "price":"31.88万"
+        },
+        {
+            "cid":5850,
+            "name":"2020款 40 TFSI 时尚致雅型",
+            "img":"",
+            "sale_state":"在售",
+            "scale":"中型车",
+            "year":"2020",
+            "price":"31.88万"
+        },
+        {
+            "cid":5851,
+            "name":"2020款 40 TFSI 豪华动感型",
+            "img":"",
+            "sale_state":"在售",
+            "scale":"中型车",
+            "year":"2020",
+            "price":"34.38万"
+        },
+        {
+            "cid":5852,
+            "name":"2020款 40 TFSI 豪华致雅型",
+            "img":"",
+            "sale_state":"在售",
+            "scale":"中型车",
+            "year":"2020",
+            "price":"34.38万"
+        },
+        {
+            "cid":5853,
+            "name":"2021款 40 TFSI 进享人生版",
+            "img":"",
+            "sale_state":"在售",
+            "scale":"中型车",
+            "year":"2021",
+            "price":"35.44万"
+        },
+        {
+            "cid":5854,
+            "name":"2020款 40 TFSI quattro 豪华动感型",
+            "img":"",
+            "sale_state":"在售",
+            "scale":"中型车",
+            "year":"2020",
+            "price":"36.38万"
+        },
+        {
+            "cid":5855,
+            "name":"2020款 40 TFSI quattro 豪华致雅型",
+            "img":"",
+            "sale_state":"在售",
+            "scale":"中型车",
+            "year":"2020",
+            "price":"36.38万"
+        },
+        {
+            "cid":5856,
+            "name":"2020款 45 TFSI quattro 臻选动感型",
+            "img":"",
+            "sale_state":"在售",
+            "scale":"中型车",
+            "year":"2020",
+            "price":"39.68万"
+        },
+        {
+            "cid":5857,
+            "name":"2020款 45 TFSI quattro 臻选致雅型",
+            "img":"",
+            "sale_state":"在售",
+            "scale":"中型车",
+            "year":"2020",
+            "price":"39.68万"
+        },
+        {
+            "cid":5858,
+            "name":"2022款 35 TFSI 时尚动感型",
+            "img":"",
+            "sale_state":"在售",
+            "scale":"中型车",
+            "year":"2022",
+            "price":"0.00万"
+        },
+        {
+            "cid":5859,
+            "name":"2022款 40 TFSI 时尚动感型",
+            "img":"",
+            "sale_state":"在售",
+            "scale":"中型车",
+            "year":"2022",
+            "price":"0.00万"
+        },
+        {
+            "cid":5860,
+            "name":"2022款 40 TFSI 时尚致雅型",
+            "img":"",
+            "sale_state":"在售",
+            "scale":"中型车",
+            "year":"2022",
+            "price":"0.00万"
+        },
+        {
+            "cid":5861,
+            "name":"2022款 40 TFSI 豪华动感型",
+            "img":"",
+            "sale_state":"在售",
+            "scale":"中型车",
+            "year":"2022",
+            "price":"0.00万"
+        },
+        {
+            "cid":5862,
+            "name":"2022款 40 TFSI 豪华致雅型",
+            "img":"",
+            "sale_state":"在售",
+            "scale":"中型车",
+            "year":"2022",
+            "price":"0.00万"
+        },
+        {
+            "cid":5863,
+            "name":"2022款 40 TFSI quattro RS Edition",
+            "img":"",
+            "sale_state":"在售",
+            "scale":"中型车",
+            "year":"2022",
+            "price":"0.00万"
+        },
+        {
+            "cid":5864,
+            "name":"2022款 45 TFSI quattro 臻选动感型",
+            "img":"",
+            "sale_state":"在售",
+            "scale":"中型车",
+            "year":"2022",
+            "price":"0.00万"
+        },
+        {
+            "cid":5865,
+            "name":"2019款 35 TFSI 进取型 国VI",
+            "img":"",
+            "sale_state":"停售",
+            "scale":"中型车",
+            "year":"2019",
+            "price":"28.68万"
+        },
+        {
+            "cid":5866,
+            "name":"2019款 40 TFSI 进取型 国VI",
+            "img":"",
+            "sale_state":"停售",
+            "scale":"中型车",
+            "year":"2019",
+            "price":"30.08万"
+        },
+        {
+            "cid":5867,
+            "name":"2019款 40 TFSI 时尚型 国VI",
+            "img":"",
+            "sale_state":"停售",
+            "scale":"中型车",
+            "year":"2019",
+            "price":"33.58万"
+        },
+        {
+            "cid":5868,
+            "name":"2019款 40 TFSI 运动型 国VI",
+            "img":"",
+            "sale_state":"停售",
+            "scale":"中型车",
+            "year":"2019",
+            "price":"36.28万"
+        },
+        {
+            "cid":5869,
+            "name":"2019款 45 TFSI quattro 个性运动版 国VI",
+            "img":"",
+            "sale_state":"停售",
+            "scale":"中型车",
+            "year":"2019",
+            "price":"36.28万"
+        },
+        {
+            "cid":5870,
+            "name":"2019款 45 TFSI quattro 运动型 国VI",
+            "img":"",
+            "sale_state":"停售",
+            "scale":"中型车",
+            "year":"2019",
+            "price":"40.18万"
+        },
+        {
+            "cid":5871,
+            "name":"2019款 35 TFSI 进取型 国V",
+            "img":"",
+            "sale_state":"停售",
+            "scale":"中型车",
+            "year":"2019",
+            "price":"28.68万"
+        },
+        {
+            "cid":5872,
+            "name":"2019款 40 TFSI 进取型 国V",
+            "img":"",
+            "sale_state":"停售",
+            "scale":"中型车",
+            "year":"2019",
+            "price":"30.08万"
+        },
+        {
+            "cid":5873,
+            "name":"2019款 40 TFSI 时尚型 国V",
+            "img":"",
+            "sale_state":"停售",
+            "scale":"中型车",
+            "year":"2019",
+            "price":"33.58万"
+        }
+    ]
+}
+
+
+接口地址：https://api.tanshuapi.com/api/car/v1/carDetail
+返回格式：json
+请求方式：不限
+请求示例：https://api.tanshuapi.com/api/car/v1/carDetail?cid=6001&key=
+接口备注：● 标配| ○ 选配| - 无| '' 该参数无数据
+请求参数说明:
+名称	必填	类型	说明
+key	是	string	个人中心查看
+cid	是	int	车型ID，车辆销售车型cid返回或者vin码查询返回cid
+返回参数说明:
+名称	类型	说明
+data	object	详见JSON返回示例， 参数中文说明：https://www.tanshuapi.com/news/detail-87
+
+
+{
+    "code": 1,
+    "msg": "操作成功",
+    "data": {
+        "cid": 6001,
+        "name": "2018款 30周年年型 35 TFSI 时尚型",
+        "series_name": "奥迪A6L",
+        "brand_name": "奥迪",
+        "letter": "A",
+        "year": "2018",
+        "price": "41.78万",
+        "market_date": "2017.08",
+        "stop_date": "2019.01.15",
+        "sale_state": "停售",
+        "scale": "中大型车",
+        "effluent_standard": "国V",
+        "img": "",
+        "displacement": "2.0",
+        "displacement_ml": "1984",
+        "gearbox_number": "0CK_DL382",
+        "chassis_number": "C7(4G)",
+        "common": {
+            "kcsj": "",
+            "mcsj": "",
+            "kcdlbfb": "",
+            "zdgl": "165",
+            "zdnj": "350",
+            "fdj": "2.0T 224马力 L4",
+            "ddj": "",
+            "gearbox": "7挡湿式双离合",
+            "size": "5036*1874*1466",
+            "csjg": "三厢车",
+            "zgcs": "245",
+            "gfjs": "7.5",
+            "scjs": "",
+            "sczd": "",
+            "scxhlc": "",
+            "sckcsj": "",
+            "scmcsj": "",
+            "nedczhyh": "6.6",
+            "wltczhyh": "",
+            "zdhdztyh": "",
+            "scyh": "",
+            "car_warranty": "三年或10万公里",
+            "car_warranty_first": "-"
+        },
+        "gearbox_body": {
+            "gearbox": "7挡湿式双离合",
+            "gearnum": "7",
+            "geartype": "湿式双离合变速箱(DCT)",
+            "geartypejc": "7挡湿式双离合",
+            "length": "5036",
+            "width": "1874",
+            "high": "1466",
+            "wheelbase": "3012",
+            "trackfront": "-",
+            "trackrear": "-",
+            "jjj": "",
+            "lqj": "",
+            "zxldjx": "110",
+            "cms": "4",
+            "zws": "5",
+            "yxrj": "75",
+            "xlxrj": "470",
+            "full_weight": "1770",
+            "full_weight_max": ""
+        },
+        "engine": {
+            "engine_model": "CUH",
+            "displacement_ml": "1984",
+            "displacement": "2.0",
+            "jqxs": "涡轮增压",
+            "fdjbj": "-",
+            "qgplxs": "L",
+            "qfs": "4",
+            "mgqms": "4",
+            "ysb": "",
+            "pqjg": "DOHC",
+            "gj": "",
+            "xc": "",
+            "zdml": "224",
+            "zdgl": "165",
+            "zdglzs": "4500-6200",
+            "zdnj": "350",
+            "zdnjzs": "1500-4500",
+            "fdjtyjs": "",
+            "zdjgl": "-",
+            "rlxs": "汽油",
+            "ryxh": "95号",
+            "gyfs": "混合喷射",
+            "ggcl": "铝合金",
+            "gtcl": "铸铁"
+        },
+        "electric": {
+            "djlx": "",
+            "ddjzgl": "",
+            "ddjznj": "",
+            "qddjzdgl": "",
+            "qddjzdnj": "",
+            "hddzdgl": "",
+            "hdjzdnj": "",
+            "ztzhgl": "",
+            "xtzhnj": "",
+            "qddjs": "",
+            "djbj": "",
+            "dclx": "",
+            "dxpp": "",
+            "gxbcdxhlc": "",
+            "dcnl": "",
+            "bglhdl": "",
+            "kcgl": "",
+            "dczzb": "",
+            "kcsj": "",
+            "mcsj": "",
+            "kcdl": "",
+            "dclqfs": "",
+            "hd": ""
+        },
+        "chassis": {
+            "driven_type": "前置前驱",
+            "four_drive_form": "-",
+            "csqjg": "-",
+            "front_suspension_type": "五连杆独立悬架",
+            "rear_suspension_type": "梯形连杆式独立悬架",
+            "steering_type": "电动助力",
+            "body_type": "承载式"
+        },
+        "wheel": {
+            "front_brake_type": "通风盘式",
+            "rear_brake_type": "通风盘式",
+            "parking_brake_type": "电子驻车",
+            "front_tyre_size": "245/45 R18",
+            "rear_tyre_size": "245/45 R18",
+            "spare_tyres_ize": "非全尺寸"
+        },
+        "safety": {
+            "zfjsaqqn": "主●/副●",
+            "qhcqn": "前●/后●",
+            "qhtbqn": "前●/后●",
+            "xbqn": "",
+            "fjszdqn": "",
+            "qpzjqn": "",
+            "hpaqdsqn": "",
+            "hpzyfxhqn": "",
+            "hpzyaqqn": "",
+            "bdxrbh": "",
+            "tyjc": "● 胎压报警",
+            "qqbqlt": "-",
+            "aqdwjts": "● 前排",
+            "etzyjk": "●",
+            "abs": "●",
+            "zdlfp": "●",
+            "scfz": "●",
+            "qylkz": "●",
+            "cswdkz": "●",
+            "cdplyj": "○",
+            "zdsc": "-",
+            "pljstx": "-",
+            "qfpzyj": "",
+            "dljyhj": "●",
+            "hfpzyj": "",
+            "kmyj": "",
+            "xzjly": ""
+        },
+        "control": {
+            "jsmsqh": "● 运动,● 经济,● 标准/舒适",
+            "nlhsxt": "",
+            "zdzc": "●",
+            "spfz": "●",
+            "dphj": "-",
+            "kbzxb": "",
+            "dtbms": "",
+            "fdjtq": "●"
+        },
+        "assisted_driving_hardware": {
+            "zcld": "前●/后●",
+            "jsfzyx": "● 倒车影像,○ 360度全景影像(4000)",
+            "sxtsl": "",
+            "tmdp": ""
+        },
+        "assisted_driving_feature": {
+            "yhxt": "● 定速巡航,○ 全速自适应巡航",
+            "fzjsdj": "",
+            "dcccyj": "",
+            "wxdh": "●",
+            "dhlkxx": "-",
+            "bxfz": "○",
+            "cdbcfz": "○(6500)",
+            "cdjzbc": "",
+            "ysxt": "○",
+            "fzjsxt": "",
+            "dljtsb": "",
+            "ykbc": "",
+            "zdbc": "○",
+            "yczh": "",
+            "zdjsfzld": ""
+        },
+        "four_wheel_drive": {
+            "kbxj": "○ 悬架软硬调节,○ 悬架高低调节",
+            "kqxj": "○",
+            "dcgyxj": "",
+            "zycsqsz": "",
+            "zdzx": "",
+            "xhcsq": "",
+            "ssgy": "",
+            "dssq": ""
+        },
+        "external": {
+            "lqcz": "● 铝合金",
+            "ddhbx": "○",
+            "gyhbx": "",
+            "ddhbxwzjy": "",
+            "fdjdzfs": "●",
+            "cnzks": "●",
+            "yslx": "● 遥控钥匙",
+            "wysqd": "●",
+            "wysjr": "○ 全车",
+            "wksjcm": "",
+            "ycqd": "",
+            "dcyjr": "",
+            "ydwgtj": "",
+            "jqgs": "",
+            "cdxlj": "",
+            "ddrlb": "",
+            "ddxhcm": "",
+            "chmxs": "",
+            "wmbldlkq": "",
+            "ddbs": "",
+            "ccjtp": "",
+            "ddkttb": ""
+        },
+        "light": {
+            "jgdg": "● LED",
+            "ygdg": "● LED",
+            "dgts": "○ 矩阵式",
+            "ledrjxcd": "●",
+            "zsyyjg": "○",
+            "zdtd": "●",
+            "cqwd": "",
+            "qddyw": "●",
+            "ddgdkt": "●",
+            "ddqxzz": "●",
+            "ddycgb": "●",
+            "zxfzd": "",
+            "zxtd": "",
+            "cmsydd": "",
+            "cnhjfwd": "○"
+        },
+        "glass": {
+            "tclx": "● 电动天窗,○ 可开启全景天窗",
+            "ddcc": "前●/后●",
+            "ccyjsj": "● 全车",
+            "ccfjs": "●",
+            "dcgybl": "",
+            "hfdzyl": "●",
+            "hpcczyl": "● 手动",
+            "hpcysbl": "",
+            "cnhzj": "● 主驾驶+照明灯,● 副驾驶+照明灯",
+            "hys": "-",
+            "gyys": "● 雨量感应式",
+            "jrpzh": "",
+            "xktc": "",
+            "whsj": "● 电动调节,● 电动折叠,○ 后视镜记忆,● 后视镜加热,● 锁车自动折叠,○ 自动防眩目",
+            "nhsj": "● 自动防眩目"
+        },
+        "internal": {
+            "fxpcz": "● 真皮",
+            "fxpwztj": "● 手动上下+前后调节,○ 电动上下+前后调节",
+            "hdxs": "",
+            "dgnfxp": "●",
+            "fxphd": "●",
+            "fxpjr": "-",
+            "fxpjy": "-",
+            "xcdnpm": "● 彩色",
+            "qyjybp": "-",
+            "yjybcc": "",
+            "hudttszxs": "○"
+        },
+        "interconnect_system": {
+            "zkcspm": "● 普通液晶屏",
+            "zkpmcc": "",
+            "zkxpmcc": "",
+            "lydh": "●",
+            "dljyhj": "●",
+            "zkyjp": "",
+            "sjhl": "●",
+            "yysb": "● 多媒体系统,● 导航,● 电话",
+            "zcznxt": "",
+            "sskz": "",
+            "mmsb": "",
+            "fjylp": "",
+            "czds": "○",
+            "hpyjpm": "",
+            "hpkzdmt": "",
+            "czcd": "● 单碟DVD,○ 多碟DVD系统(6000)",
+            "clw": "●",
+            "otasj": "-",
+            "appyckz": "",
+            "wifi": "",
+            "zdjz": ""
+        },
+        "multimedia": {
+            "ysqpp": "○ BOSE(11500)",
+            "ysqsl": "● 10-11喇叭,○ ≥12喇叭",
+            "cdjk": "● USB,● AUX,● SD",
+            "usbsl": "● 前排2个",
+            "sjwxcd": "",
+            "220dy": "",
+            "xlxdy": ""
+        },
+        "seat": {
+            "zycz": "● 真皮",
+            "ydfgzy": "",
+            "zzytjfs": "● 前后调节,● 靠背调节,● 高低调节(4向),● 腰部支撑(4向)",
+            "fzytjfs": "● 前后调节,● 靠背调节,● 高低调节(4向),● 腰部支撑(4向)",
+            "ddzytj": "主●/副●",
+            "qpzygn": "○ 加热,○ 通风",
+            "ddzyjy": "○ 驾驶位",
+            "fjshptj": "○",
+            "depzytj": "",
+            "hpzyddtj": "",
+            "hpzygn": "",
+            "hpxzb": "",
+            "depdlzy": "",
+            "zybj": "",
+            "hpzydfxs": "",
+            "hpzyddfd": "",
+            "qhzyfs": "前●/后●",
+            "hpbj": "●",
+            "jrbj": ""
+        },
+        "fridge": {
+            "ktwdkz": "● 自动空调",
+            "hpdlkt": "○",
+            "hzcfk": "●",
+            "wdfqkz": "●",
+            "czkqjhq": "-",
+            "pm25zz": "-",
+            "flzfsq": "",
+            "cnxfzz": "",
+            "czbx": ""
+        }
+    }
+}
+              

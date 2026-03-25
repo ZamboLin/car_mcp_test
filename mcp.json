@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "car-mcp-server": {
+      "command": "npx",
+      "args": ["node", "index.js"],
+      "env": {
+        "API_KEY": "42a1c18833e9bd5d2a31eea80efb14dd",
+        "PORT": "3001"
+      }
+    }
+  }
+}

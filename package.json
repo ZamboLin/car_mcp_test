@@ -1,0 +1,17 @@
+{
+  "name": "car-mcp-server",
+  "version": "1.0.0",
+  "description": "车辆车型查询MCP Server",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": ["mcp", "car", "vehicle", "modelcontextprotocol"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}
